@@ -1,0 +1,7 @@
+pandas
+matplotlib
+ipykernel
+numpy
+lightgbm
+streamlit
+pyarrow
