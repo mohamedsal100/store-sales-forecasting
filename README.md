@@ -63,6 +63,8 @@ There is no ground truth for this period, so the validation score above is the e
 
 `streamlit_app.py` is a small Streamlit app: pick a store and a product family and see recent sales, the 16-day forecast and the validation result. It reads small files from `app/data/` (recent history, the forecast and the validation predictions), so it does not need the raw data or the model.
 
+![Streamlit app: sales history and 16-day forecast](reports/figures/app_screenshot.png)
+
 ```powershell
 .\.venv\Scripts\python.exe -m src.prepare_app_data   # rebuild app/data/ (needs data/raw/)
 .\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
